@@ -92,8 +92,21 @@ timestamp,adc,pressure,bpm,state
 200,820,60.1,120,RUNNING
 300,1200,87.9,120,RUNNING
 ```
-
 The values above are illustrative.
+
+## Project Screenshots
+
+## 1. PWM Output
+[PWM Output]-(pwm_output.png)
+
+## 2. Pressure Monitoring
+[Pressure Monitoring]-(pressure_monitoring.png)
+
+## 3. UART Commands
+[UART Commands]-(uart_commands.png)
+
+## 4. CSV Telemetry
+[CSV Telemetry]-(CSV.telemetry.png)
 
 ## Safety Mechanism
 
