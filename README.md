@@ -1,8 +1,8 @@
-# Mini Flow Model Pump Controller
+# Smart Flow Model Pump Controller
 
 ## Project Overview
 
-The Mini Flow Model Pump Controller is an ESP32-based embedded system developed using Embedded C and ESP-IDF.
+The Smart Flow Model Pump Controller is an ESP32-based embedded system developed using Embedded C and ESP-IDF.
 
 This project demonstrates pump control using BPM-based PWM, pressure sensor monitoring, UART command communication, system state management, and overpressure protection.
 
